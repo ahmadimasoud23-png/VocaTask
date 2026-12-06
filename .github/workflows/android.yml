@@ -38,4 +38,4 @@ jobs:
         with:
           name: VocaTask-github-debug-apk
           path: app/build/outputs/apk/github/debug/*.apk
-          retention-days: 14
+          retention-days: 14      
